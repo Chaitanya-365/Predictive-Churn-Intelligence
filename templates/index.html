@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Predictive Churn Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>💼 Predictive Churn Intelligence</h1>
+        <p>Welcome, {{ user }}!</p>
+
+        <form action="/predict" method="POST">
+            <label>Credit Score</label>
+            <input type="number" step="0.01" name="credit_score" required>
+
+            <label>Age</label>
+            <input type="number" step="1" name="age" required>
+
+            <label>Balance</label>
+            <input type="number" step="0.01" name="balance" required>
+
+            <label>Estimated Salary</label>
+            <input type="number" step="0.01" name="salary" required>
+
+            <label>Tenure (years)</label>
+            <input type="number" step="1" name="tenure" required>
+
+            <label>Number of Products</label>
+            <input type="number" step="1" name="products" required>
+
+            <label>Has Credit Card?</label>
+            <select name="has_card">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+            </select>
+
+            <label>Is Active Member?</label>
+            <select name="is_active">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+            </select>
+
+            <button type="submit">Predict Churn</button>
+        </form>
+
+        <a href="/logout" class="logout">Logout</a>
+    </div>
+</body>
+</html>

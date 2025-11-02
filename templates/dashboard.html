@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customer Churn Dashboard</title>
+  <style>
+    body { font-family: Arial; background: #f0f2f5; text-align: center; }
+    form { background: white; padding: 30px; margin: 50px auto; border-radius: 10px; width: 400px; }
+    input, select { margin: 8px; padding: 8px; width: 90%; }
+    button { background: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h2>📊 Predict Customer Churn</h2>
+  <form action="/predict" method="post">
+    <label>Gender (Male=1, Female=0):</label><input name="gender" required><br>
+    <label>Senior Citizen (Yes=1, No=0):</label><input name="senior" required><br>
+    <label>Partner (Yes=1, No=0):</label><input name="partner" required><br>
+    <label>Dependents (Yes=1, No=0):</label><input name="dependents" required><br>
+    <label>Tenure (months):</label><input name="tenure" required><br>
+    <label>Monthly Charges:</label><input name="monthly" required><br>
+    <label>Total Charges:</label><input name="total" required><br>
+    <label>Contract Type (Two Year=1, Other=0):</label><input name="contract" required><br>
+    <label>Paperless Billing (Yes=1, No=0):</label><input name="paperless" required><br>
+    <label>Payment Method (Electronic Check=1, Others=0):</label><input name="payment" required><br>
+    <button type="submit">Predict</button>
+  </form>
+  <a href="/logout">Logout</a>
+</body>
+</html>
